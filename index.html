@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laone - Learn, Build, Test, Get Hired</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons@4.28.0/dist/feather.min.js"></script>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <div class="nav-brand">
+                    <h2>Laone</h2>
+                    <span class="tagline">Learn, Build, Test, Get Hired</span>
+                </div>
+                <div class="nav-menu" id="navMenu">
+                    <a href="#home">Home</a>
+                    <a href="#roadmaps">Roadmaps</a>
+                    <a href="#success">Success Stories</a>
+                    <a href="#about">About</a>
+                    <a href="#contact">Contact</a>
+                    <button class="btn btn--primary" id="loginBtn">Login</button>
+                </div>
+                <div class="nav-toggle" id="navToggle">
+                    <i data-feather="menu"></i>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Transform Your Career with Industry-Ready Roadmaps</h1>
+                <p class="hero-subtitle">Get job-ready for free with roadmaps created by top companies. Learn the right skills and land your dream job.</p>
+                
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <h3>75%+</h3>
+                        <span>Placement Rate</span>
+                    </div>
+                    <div class="stat-item">
+                        <h3>₹8-15 LPA</h3>
+                        <span>Average Salary</span>
+                    </div>
+                    <div class="stat-item">
+                        <h3>500+</h3>
+                        <span>Success Stories</span>
+                    </div>
+                    <div class="stat-item">
+                        <h3>50+</h3>
+                        <span>Partner Companies</span>
+                    </div>
+                </div>
+
+                <div class="hero-cta">
+                    <button class="btn btn--primary btn--lg" id="startJourneyBtn">Start Your Journey Free</button>
+                    <button class="btn btn--outline btn--lg" id="partnerBtn">Partner With Us</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="how-it-works">
+        <div class="container">
+            <h2>How It Works</h2>
+            <div class="steps-grid">
+                <div class="step">
+                    <div class="step-icon">📚</div>
+                    <h3>Learn</h3>
+                    <p>Follow industry-aligned roadmaps with free resources and mentorship</p>
+                </div>
+                <div class="step">
+                    <div class="step-icon">🛠️</div>
+                    <h3>Build</h3>
+                    <p>Create real-world projects that showcase your skills to employers</p>
+                </div>
+                <div class="step">
+                    <div class="step-icon">✅</div>
+                    <h3>Test</h3>
+                    <p>Validate your skills through company-designed assessments</p>
+                </div>
+                <div class="step">
+                    <div class="step-icon">🎯</div>
+                    <h3>Get Hired</h3>
+                    <p>Get placed in top companies with guaranteed job support</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Roadmaps Section -->
+    <section id="roadmaps" class="roadmaps">
+        <div class="container">
+            <div class="section-header">
+                <h2>Choose Your Career Path</h2>
+                <p>Industry-designed roadmaps to make you job-ready in 8 months</p>
+            </div>
+            
+            <div class="roadmaps-grid">
+                <div class="roadmap-card">
+                    <div class="roadmap-header">
+                        <h3>AI/ML Engineer</h3>
+                        <span class="growth">36% growth</span>
+                    </div>
+                    <div class="salary-range">₹12-18 LPA</div>
+                    <p>Master Python, Machine Learning, Deep Learning, and Generative AI</p>
+                    <div class="roadmap-stats">
+                        <span><i data-feather="clock"></i> 8 months</span>
+                        <span><i data-feather="users"></i> High demand</span>
+                    </div>
+                    <button class="btn btn--primary btn--full-width roadmap-btn">View Roadmap</button>
+                </div>
+
+                <div class="roadmap-card">
+                    <div class="roadmap-header">
+                        <h3>Full Stack Developer</h3>
+                        <span class="growth">20% growth</span>
+                    </div>
+                    <div class="salary-range">₹8-15 LPA</div>
+                    <p>Learn MERN stack, APIs, and modern web development</p>
+                    <div class="roadmap-stats">
+                        <span><i data-feather="clock"></i> 8 months</span>
+                        <span><i data-feather="code"></i> Most popular</span>
+                    </div>
+                    <button class="btn btn--primary btn--full-width roadmap-btn">View Roadmap</button>
+                </div>
+
+                <div class="roadmap-card">
+                    <div class="roadmap-header">
+                        <h3>Data Analyst</h3>
+                        <span class="growth">25% growth</span>
+                    </div>
+                    <div class="salary-range">₹6-12 LPA</div>
+                    <p>Excel, SQL, Python, Power BI, and business intelligence</p>
+                    <div class="roadmap-stats">
+                        <span><i data-feather="clock"></i> 8 months</span>
+                        <span><i data-feather="trending-up"></i> Fast growing</span>
+                    </div>
+                    <button class="btn btn--primary btn--full-width roadmap-btn">View Roadmap</button>
+                </div>
+
+                <div class="roadmap-card">
+                    <div class="roadmap-header">
+                        <h3>Cloud/DevOps Engineer</h3>
+                        <span class="growth">25% growth</span>
+                    </div>
+                    <div class="salary-range">₹10-16 LPA</div>
+                    <p>AWS, Azure, Docker, Kubernetes, and infrastructure</p>
+                    <div class="roadmap-stats">
+                        <span><i data-feather="clock"></i> 8 months</span>
+                        <span><i data-feather="server"></i> High paying</span>
+                    </div>
+                    <button class="btn btn--primary btn--full-width roadmap-btn">View Roadmap</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Success Stories -->
+    <section id="success" class="success-stories">
+        <div class="container">
+            <div class="section-header">
+                <h2>Success Stories</h2>
+                <p>Real freshers, real transformations, real success</p>
+            </div>
+            
+            <div class="stories-grid">
+                <div class="story-card">
+                    <div class="story-header">
+                        <div class="profile-avatar">PS</div>
+                        <div>
+                            <h4>Priya Sharma</h4>
+                            <p>Pune University → AI/ML Engineer at TCS</p>
+                        </div>
+                    </div>
+                    <div class="salary-improvement">
+                        <span class="before">₹3.5 LPA</span>
+                        <i data-feather="arrow-right"></i>
+                        <span class="after">₹12 LPA</span>
+                    </div>
+                    <blockquote>"Laone transformed my career completely. The roadmap was perfectly aligned with what companies actually need."</blockquote>
+                </div>
+
+                <div class="story-card">
+                    <div class="story-header">
+                        <div class="profile-avatar">AP</div>
+                        <div>
+                            <h4>Arjun Patel</h4>
+                            <p>VIT Chennai → Full Stack Developer at Razorpay</p>
+                        </div>
+                    </div>
+                    <div class="salary-improvement">
+                        <span class="before">₹4 LPA offer</span>
+                        <i data-feather="arrow-right"></i>
+                        <span class="after">₹14 LPA</span>
+                    </div>
+                    <blockquote>"The hands-on projects and industry mentorship made all the difference. Got hired in just 6 months!"</blockquote>
+                </div>
+
+                <div class="story-card">
+                    <div class="story-header">
+                        <div class="profile-avatar">SR</div>
+                        <div>
+                            <h4>Sneha Reddy</h4>
+                            <p>BITS Hyderabad → Data Analyst at Flipkart</p>
+                        </div>
+                    </div>
+                    <div class="salary-improvement">
+                        <span class="before">No offers</span>
+                        <i data-feather="arrow-right"></i>
+                        <span class="after">₹10 LPA</span>
+                    </div>
+                    <blockquote>"From having zero offers to landing my dream job at Flipkart. Laone's approach actually works!"</blockquote>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Partner Companies -->
+    <section class="partner-companies">
+        <div class="container">
+            <h2>Our Partner Companies</h2>
+            <p>Top companies trust Laone for hiring job-ready talent</p>
+            <div class="companies-grid">
+                <div class="company-logo">TCS</div>
+                <div class="company-logo">Infosys</div>
+                <div class="company-logo">HCLTech</div>
+                <div class="company-logo">Wipro</div>
+                <div class="company-logo">Tech Mahindra</div>
+                <div class="company-logo">Accenture</div>
+                <div class="company-logo">Flipkart</div>
+                <div class="company-logo">Razorpay</div>
+                <div class="company-logo">PhonePe</div>
+                <div class="company-logo">Microsoft</div>
+                <div class="company-logo">Google India</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>About Laone</h2>
+                    <div class="mission-vision">
+                        <div class="mission">
+                            <h3>Mission</h3>
+                            <p>To make freshers job-ready for free with roadmaps created by companies, so that they learn the right skills and become ready for real jobs.</p>
+                        </div>
+                        <div class="vision">
+                            <h3>Vision</h3>
+                            <p>To make Indian youth skilled and confident, and to become the first choice for companies when hiring fresh talent.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="team-section">
+                    <h3>Leadership Team</h3>
+                    <div class="team-grid">
+                        <div class="team-card">
+                            <div class="team-avatar">RD</div>
+                            <h4>Rushikesh Dalavi</h4>
+                            <p>Founder & TechLead</p>
+                        </div>
+                        <div class="team-card">
+                            <div class="team-avatar">CLK</div>
+                            <h4>Ching Lim Ku</h4>
+                            <p>CTO</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h2>Get in Touch</h2>
+                    <p>Ready to transform your career or partner with us? Let's talk!</p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i data-feather="mail"></i>
+                            <div>
+                                <h4>Email</h4>
+                                <p>techmatelabs@gmail.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i data-feather="phone"></i>
+                            <div>
+                                <h4>Phone</h4>
+                                <p>+1 989-394-4856</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i data-feather="map-pin"></i>
+                            <div>
+                                <h4>Address</h4>
+                                <p>805, Tech Park, Airport Rd, Yervada<br>Maharashtra, Pune, India, 411006</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <label class="form-label">Name</label>
+                        <input type="text" class="form-control" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Email</label>
+                        <input type="email" class="form-control" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Subject</label>
+                        <select class="form-control" required>
+                            <option value="">Select a topic</option>
+                            <option value="fresher">I'm a fresher looking to upskill</option>
+                            <option value="company">I'm a company interested in partnering</option>
+                            <option value="general">General inquiry</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Message</label>
+                        <textarea class="form-control" rows="4" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn--primary btn--full-width">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>Laone</h3>
+                    <p>Learn, Build, Test, Get Hired</p>
+                    <p>Making freshers job-ready for free</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <a href="#roadmaps">Roadmaps</a>
+                    <a href="#success">Success Stories</a>
+                    <a href="#about">About Us</a>
+                    <a href="#contact">Contact</a>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact</h4>
+                    <p>techmatelabs@gmail.com</p>
+                    <p>+1 989-394-4856</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Laone. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Login Modal -->
+    <div class="modal hidden" id="loginModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Login to Laone</h3>
+                <button class="modal-close" id="closeLogin">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="user-type-tabs">
+                    <button class="tab-btn active" data-tab="fresher">Fresher</button>
+                    <button class="tab-btn" data-tab="company">Company</button>
+                </div>
+                
+                <form class="login-form" id="loginForm">
+                    <div class="form-group">
+                        <label class="form-label">Email</label>
+                        <input type="email" class="form-control" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Password</label>
+                        <input type="password" class="form-control" required>
+                    </div>
+                    <button type="submit" class="btn btn--primary btn--full-width">Login</button>
+                </form>
+                
+                <div class="modal-footer">
+                    <p>Don't have an account? <a href="#" id="showRegister">Sign up here</a></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Register Modal -->
+    <div class="modal hidden" id="registerModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Join Laone</h3>
+                <button class="modal-close" id="closeRegister">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="user-type-tabs">
+                    <button class="tab-btn active" data-tab="fresher">Fresher</button>
+                    <button class="tab-btn" data-tab="company">Company</button>
+                </div>
+                
+                <form class="register-form" id="registerForm">
+                    <div class="form-group">
+                        <label class="form-label">Full Name</label>
+                        <input type="text" class="form-control" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Email</label>
+                        <input type="email" class="form-control" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Phone</label>
+                        <input type="tel" class="form-control" required>
+                    </div>
+                    <div class="form-group fresher-only">
+                        <label class="form-label">College/University</label>
+                        <input type="text" class="form-control">
+                    </div>
+                    <div class="form-group company-only hidden">
+                        <label class="form-label">Company Name</label>
+                        <input type="text" class="form-control">
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Password</label>
+                        <input type="password" class="form-control" required>
+                    </div>
+                    <button type="submit" class="btn btn--primary btn--full-width">Sign Up</button>
+                </form>
+                
+                <div class="modal-footer">
+                    <p>Already have an account? <a href="#" id="showLogin">Login here</a></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
